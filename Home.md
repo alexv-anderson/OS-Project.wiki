@@ -1,6 +1,6 @@
 Welcome to the OS-Project wiki!
 
-[Test internal link](#internal-link)
+[Test internal link](#hello)
 <br/>
 <br/>
 <br/>
@@ -19,4 +19,4 @@ Welcome to the OS-Project wiki!
 <br/>
 <br/>
 <br/>
-### Hello <a id="internal-link"></a>
+### Hello

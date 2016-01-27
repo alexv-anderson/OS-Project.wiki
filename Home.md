@@ -19,4 +19,4 @@ Welcome to the OS-Project wiki!
 <br/>
 <br/>
 <br/>
-Hello(#internal-link)
+<a id="#internal-link">Hello</a>
